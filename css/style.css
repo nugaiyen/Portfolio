@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0 ;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #181e22;
+    color: #8ec8e7;
+    font-family: 'IBM Plex Mono', monospace;
+    margin:  0 120px ;
+}
+
+p {
+    color: #9f9f9f;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #9f9f9f;
+}
+
+h2{
+    padding: 5px 10px;
+    font-size: 18px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    
+}
+
+nav p {
+    color: #8ec8e7;
+    font-size: 15px;
+   
+}
+
+.nav-link {
+    color: #9f9f9f;
+    text-decoration: none;
+    font-size: 13px;
+  
+}
+
+.nav-link:hover {
+    color: #8ec8e7;
+    text-decoration: none;
+}
+
+.nav-links a {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background-color: #8ec8e7;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+ /* End nav  */
+
+/* Container */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    padding: 20px 0;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0); 
+}
+
+.box {
+    height:350px;
+    width: 480px;
+    background-color: rgba(127, 170, 184, 0.116);
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px #181e22;
+    border: 2px solid #27414f;
+    padding: 10px;
+    overflow-wrap: break-word;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.box:hover {
+    box-shadow: 0px 4px 10px #8ec8e7;
+    border: 2px solid #8ec8e7;
+    cursor: pointer;
+}
+
+.box p {
+    padding: 2px 10px; 
+    font-size: 13px;
+    align-self: stretch;
+    text-align: left;
+
+}
+
+.box img {
+    height: 230px;
+    width: 450px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    
+
+}
+
+.paper {
+    line-height: 1.6;       /* more readable line spacing */
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0);
+    padding: 40px;
+    
+}
+ 
+
