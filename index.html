@@ -1,91 +1,329 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-    <title>Lindsay Nguyen | GIS Portfolio</title>
-
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GIS, spatial analysis, and data visualization portfolio.">
+  <title>Lindsay Nguyen | GIS & Spatial Analysis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style (1).css">
 </head>
-
 <body>
-
-
-    
-    <!-- Navigation -->
-     <header>
-    <nav>
-        <p>Lindsay Nguyen</p>
-            
-
-        <div class="nav-links">
-            <a href="#projects" class="nav-link">Projects</a>
-            <a href="#resume" class="nav-link">Resume</a>
-            <a href="#contact" class="nav-link">Contact</a>
-        </div>
+  <!-- Site header and navigation -->
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Lindsay Nguyen home">LN<span>.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav-contact">Get in touch <span>↗</span></a>
     </nav>
-    </header>
-  
-    <hr>
-    <p>GIS PORTFOLIO</p>
-    <hr>
+  </header>
 
-    <br><br>
-
-    <!-- Interactive web section -->
-    <p style="font-size: 20px;"> INTERACTIVE WEB </p>
-    <div class="container">
-        <!-- Collision  -->
-        <div class="box">
-            <a href="https://nugaiyen.github.io/458p6-smart-dashboard/" target="_blank">
-                <img src="img\458p6.png" >
-            </a>
-            <p style="font-size: 15px; color: azure;"> Seattle 2025 Collisions</p>
-            <p> An interactive Web GIS application that allows users to zoom in and out of certain locations to gather information on crash location and frequncy </p>
-        </div>
-
-        <!-- Symposium -->
-        <div class="box">
-            <a href="https://nugaiyen.github.io/Geography-Symposium-2026/test.html" target="_blank">
-                <img src="img\symposium.png" >
-            </a>
-            <p style="font-size: 15px; color: azure;"> Mapping Affordable and Safe Housing Near UW</p>
-            <P> An interactive Web GIS integrating housing, crime, transit, and demographic data. Used Python, GeoPandas, ArcGIS Pro, Leaflet, and MapLibre for spatial analysis and visualization.</P>
-        </div>
-        
-    </div> <!-- end of container for int. web-->
-    
-    <p style="font-size: 20px;"> ARCGIS Maps </p>
-    <div class="container">
-        <div class="box" style="height: 630px; width: 475px;">
-            <a href="https://nugaiyen.github.io/458p6-smart-dashboard/" target="_blank">
-                <img style="width: 450px; height: auto;" src="img\variation.png" >
-            </a>
-            <p>Click to read full analysis.</p>
-        </div>
-
-
-        <div class="box" style="height: 630px; width: 475px;">
-            <a href="https://nugaiyen.github.io/458p6-smart-dashboard/" target="_blank">
-                <img style="width: 450px; height: auto;" src="img\equity.png" >
-            </a>
-            <p>Click to read full analysis.</p>
-        </div>
-            
-
-    </div>
-
-    
-
-
-    
-
+  <main>
+    <!-- Hero introduction and interactive map graphic -->
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> GIS · SPATIAL ANALYSIS · DATA VISUALIZATION</p>
+        <p class="hero-intro">I’m Lindsay, a Geography graduate interested in the ways spatial data can help us understand communities, improve accessibility, and shape the places we live.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span>↓</span></a>
+          <a class="text-link" href="mailto:YOUR_EMAIL@example.com">Contact me <span>↗</span></a>
    
+      <div class="hero-bottom"><span>BASED IN WASHINGTON</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
 
+    <!-- Project gallery -->
+    <section class="work-section section-wrap" id="work">
+
+      <div class="project-toolbar" aria-label="Filter projects">
+        <span class="filter-label">FILTER BY</span>
+        <div class="filter-buttons">
+          <button class="filter-button is-active" data-filter="all" aria-pressed="true">All work <span>03</span></button>
+          <button class="filter-button" data-filter="gis" aria-pressed="false">GIS & spatial</button>
+          <button class="filter-button" data-filter="transportation" aria-pressed="false">Transportation</button>
+          <button class="filter-button" data-filter="web" aria-pressed="false">Web GIS</button>
+        </div>
+        <span class="filter-count" aria-live="polite">Showing 3 projects</span>
+      </div>
+      <div class="project-grid">
+        <!-- Project preview graphics: replace these files with screenshots from each project. -->
+        <article class="project-card" data-categories="gis web">
+          <a class="project-image" href="https://nugaiyen.github.io/Geography-Symposium-2026/test.html" target="_blank" rel="noopener">
+            <img class="project-screenshot" src="img/symposium2.png" alt="Screenshot of the Affordable and Safe Housing Near UW interactive Web GIS" loading="lazy">
+            <span class="image-cta">VIEW PROJECT ↗</span>
+          </a>
+          <div class="project-info">
+            <div><p class="project-type">INTERACTIVE MAPPING · ACCESSIBILITY</p><h3>Affordable & Safe Housing Near UW</h3></div>
+            <p class="project-description">Combined housing, safety, demographic, and transit data to explore neighborhood accessibility near the University of Washington.</p>
+            <div class="tag-row"><span>ArcGIS Pro</span><span>GeoPandas</span><span>Leaflet</span><span>MapLibre</span></div>
+          </div>
+        </article>
+
+        <article class="project-card" data-categories="web gis", >
+          <a class="project-image" href="https://nugaiyen.github.io/458p6-smart-dashboard/" target="_blank" rel="noopener">
+            <img class="project-screenshot" src="img/458p63.png" alt="Screenshot of the Seattle Collision Dashboard" loading="lazy">
+            <span class="image-topline"><span>DATA DASHBOARD / 2026</span><span>02</span></span>
+            <span class="image-cta">VIEW PROJECT ↗</span>
+          </a>
+          <div class="project-info">
+            <div><p class="project-type">TRANSPORTATION · DATA VISUALIZATION</p><h3>Seattle Collision Dashboard</h3></div>
+            <p class="project-description">Explored collision patterns across Seattle neighborhoods through an interactive dashboard and spatial data visualization.</p>
+            <div class="tag-row"><span>MapLibre GL JS</span><span>JavaScript</span><span>Data Viz</span></div>
+          </div>
+        </article>
+
+        <article class="project-card" data-categories="gis">
+          <a class="project-image" href="YOUR_PIERCE_PROJECT_URL" target="_blank" rel="noopener">
+            <img class="project-screenshot" src="img/pierce-county-pilot.png" alt="Screenshot of the Pierce County residential building identification map" loading="lazy">
+            <span class="image-topline"><span>SPATIAL ANALYSIS / 2026</span><span>03</span></span>
+            <span class="image-cta">VIEW PROJECT ↗</span>
+          </a>
+          <div class="project-info">
+            <div><p class="project-type">PROPERTY DATA · GIS WORKFLOW</p><h3>Pierce County Pilot Study</h3></div>
+            <p class="project-description">Used property attributes and geospatial data to help identify candidate residential buildings for a building electrification pilot.</p>
+            <div class="tag-row"><span>Python</span><span>GeoPandas</span><span>ArcGIS</span><span>Mapbox</span></div>
+          </div>
+        </article>
+
+        <article class="project-card" data-categories="gis">
+          <a class="project-image" href="pdf\Spatial Distribution and Reliability of the Population Aged 65+.pdf" target="_blank" rel="noopener">
+            <img class="project-screenshot" src="img/m1fixed.png" alt="Project screenshot" loading="lazy">
+            <span class="image-topline">
+                <span>SPATIAL ANALYSIS / 2026</span>
+                <span>04</span>
+            </span>
+            <span class="image-cta">VIEW PROJECT ↗</span>
+          </a>
+
+          <div class="project-info">
+              <div>
+                  <p class="project-type">PROPERTY DATA · GIS WORKFLOW</p>
+                  <h3>Spatial Distribution and Reliability of the Population Aged 65+</h3>
+              </div>
+              <p class="project-description">Project description goes here.</p>
+              <div class="tag-row">
+                  <span>ArcGIS</span>
+                  <span>Analysis</span>
+                  <span>Research</span>
+              </div>
+          </div>
+        </article>
+
+
+
+        <article class="project-card" data-categories="gis">
+          <a class="project-image" href="pdf\Equity Mapping for the People of Seattle.pdf" target="_blank" rel="noopener">
+            <img class="project-screenshot" src="img/equity.png" alt="Project screenshot" loading="lazy">
+            <span class="image-topline">
+                <span>SPATIAL ANALYSIS / 2026</span>
+                <span>04</span>
+            </span>
+            <span class="image-cta">VIEW PROJECT ↗</span>
+          </a>
+
+          <div class="project-info">
+              <div>
+                  <p class="project-type">PROPERTY DATA · GIS WORKFLOW</p>
+                  <h3>Equity Mapping for the People of Seattle</h3>
+              </div>
+              <p class="project-description">Project description goes here.</p>
+              <div class="tag-row">
+                  <span>ArcGIS</span>
+                  <span>Analysis</span>
+                  <span>Research</span>
+              </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-categories="gis">
+          <a class="project-image" href="pdf\Nighttime Light Changes in Ho Chi Minh City from 2017 - 2026.pdf" target="_blank" rel="noopener">
+            <img class="project-screenshot" src="img/lightchange.png" alt="Project screenshot" loading="lazy">
+            <span class="image-topline">
+                <span>SPATIAL ANALYSIS / 2026</span>
+                <span>04</span>
+            </span>
+            <span class="image-cta">VIEW PROJECT ↗</span>
+          </a>
+
+          <div class="project-info">
+              <div>
+                  <p class="project-type">PROPERTY DATA · GIS WORKFLOW</p>
+                  <h3>Nighttime Light Changes in Ho Chi Minh City from 2017 - 2026</h3>
+              </div>
+              <p class="project-description">Project description goes here.</p>
+              <div class="tag-row">
+                  <span>VIIR data</span>
+                  <span>Google Earth Engine</span>
+                  <span>Short analysis</span>
+                  <span>Research</span>
+              </div>
+          </div>
+        </article>
+
+
+
+        <article class="project-card" data-categories="gis">
+          <a class="project-image" href="pdf\Satellite Analysis of Nighttime Light Change in Puerto Rico Following Hurricane Maria.pdf" target="_blank" rel="noopener">
+            <img class="project-screenshot" src="img/hurricane.png" alt="Project screenshot" loading="lazy">
+            <span class="image-topline">
+                <span>SPATIAL ANALYSIS / 2026</span>
+                <span>04</span>
+            </span>
+            <span class="image-cta">VIEW PROJECT ↗</span>
+          </a>
+
+          <div class="project-info">
+              <div>
+                  <p class="project-type">PROPERTY DATA · GIS WORKFLOW</p>
+                  <h3>Satellite Analysis of Nighttime Light Change in Puerto Rico Following Hurricane Maria</h3>
+              </div>
+              <p class="project-description">Project description goes here.</p>
+              <div class="tag-row">
+                  <span>VIIR data</span>
+                  <span>Google Earth Engine</span>
+                  <span>Analysis</span>
+                  <span>Research</span>
+              </div>
+          </div>
+        </article>
+
+
+
+                <article class="project-card" data-categories="gis">
+          <a class="project-image" href="pdf/Analysis & critique on declassified satellite imagery.pdf" target="_blank" rel="noopener">
+            <img class="project-screenshot" src="img/corona.png" alt="Project screenshot" loading="lazy">
+            <span class="image-topline">
+                <span>SPATIAL ANALYSIS / 2026</span>
+                <span>04</span>
+            </span>
+            <span class="image-cta">VIEW PROJECT ↗</span>
+          </a>
+
+          <div class="project-info">
+              <div>
+                  <p class="project-type">PROPERTY DATA · GIS WORKFLOW</p>
+                  <h3>Analysis & critique on declassified satellite imagery</h3>
+              </div>
+              <p class="project-description">Project description goes here.</p>
+              <div class="tag-row">
+                  <span>Remote Sensing</span>
+                  <span>Analysis</span>
+                  <span>Research</span>
+              </div>
+          </div>
+        </article>
+
+
+      </div>
+      <!-- End of project gallery -->
+    </section>
+
+
+    <!-- About section -->
+    <section class="about-section" id="about">
+      <div class="section-wrap about-layout">
+        <div><p class="eyebrow">A LITTLE ABOUT ME / 02</p><h2>Curious about<br><span class="accent">how places work.</span></h2></div>
+        <div class="about-copy">
+          <p>I’m a recent University of Washington graduate with a B.A. in Geography (GIS) and a minor in Data Science. I’m interested in the relationship between people, places, and the systems that connect them.</p>
+          <p>My work brings together spatial analysis, data, and visual storytelling. I enjoy taking complex information and turning it into something clear, useful, and approachable, especially when it can support better decisions about communities and the built environment.</p>
+          <a class="text-link" href="YOUR_RESUME_URL" target="_blank" rel="noopener">View résumé <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills and methods -->
+    <section class="skills-section section-wrap" id="skills">
+      <div class="section-heading">
+        <div><p class="eyebrow">TOOLS & METHODS / 03</p><h2>From data to<br><span class="muted">spatial insight.</span></h2></div>
+        <p class="section-note">Tools I’ve used across coursework, research, and interactive mapping projects.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group"><span class="skill-number">01</span><h3>GIS & Mapping</h3><p>ArcGIS Pro · ArcGIS Online · QGIS · Mapbox · MapLibre · Leaflet</p></div>
+        <div class="skill-group"><span class="skill-number">02</span><h3>Data & Analysis</h3><p>Python · GeoPandas · Pandas · NumPy · SQL · R · Excel</p></div>
+        <div class="skill-group"><span class="skill-number">03</span><h3>Web & Visualization</h3><p>HTML · CSS · JavaScript · Tableau · Matplotlib · Figma</p></div>
+        <div class="skill-group"><span class="skill-number">04</span><h3>Spatial Methods</h3><p>Spatial joins · Proximity analysis · Accessibility analysis · Data cleaning</p></div>
+      </div>
+    </section>
+
+    <!-- Contact information -->
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-layout">
+        <div><p class="eyebrow">LET’S CONNECT / 04</p><h2>Have a project<br>in <span class="accent">mind?</span></h2></div>
+        <div class="contact-copy"><p>I’m always interested in connecting with people working across GIS, transportation, planning, and spatial data.</p><a class="button button-primary" href="mailto:YOUR_EMAIL@example.com">Send me an email <span>↗</span></a>
+          <div class="social-links"><a href="YOUR_LINKEDIN_URL" target="_blank" rel="noopener">LinkedIn ↗</a><a href="YOUR_GITHUB_URL" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer section-wrap"><a class="wordmark" href="#home">LN<span>.</span></a><span>DESIGNED & BUILT BY LINDSAY NGUYEN</span><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <script>
+    // Mobile navigation
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Filter the project cards by topic
+    const filterButtons = document.querySelectorAll('.filter-button');
+    const projectCards = document.querySelectorAll('.project-card');
+    const filterCount = document.querySelector('.filter-count');
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const filter = button.dataset.filter;
+        let visible = 0;
+        filterButtons.forEach(item => {
+          const active = item === button;
+          item.classList.toggle('is-active', active);
+          item.setAttribute('aria-pressed', String(active));
+        });
+        projectCards.forEach(card => {
+          const categories = card.dataset.categories.split(' ');
+          const show = filter === 'all' || categories.includes(filter);
+          card.hidden = !show;
+          if (show) visible++;
+        });
+        filterCount.textContent = `Showing ${visible} project${visible === 1 ? '' : 's'}`;
+      });
+    });
+
+    // Toggle route and point layers in the decorative map
+    document.querySelectorAll('.layer-toggle').forEach(button => {
+      button.addEventListener('click', () => {
+        const layer = button.dataset.layer;
+        const isOn = button.classList.toggle('is-on');
+        button.setAttribute('aria-pressed', String(isOn));
+        document.querySelectorAll(`.map-layer-${layer}`).forEach(item => {
+          item.style.opacity = isOn ? '' : '0';
+        });
+      });
+    });
+
+    // Highlight the current navigation section while scrolling
+    const sections = document.querySelectorAll('main section[id]');
+    const navAnchors = document.querySelectorAll('.nav-links a[href^="#"]');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navAnchors.forEach(anchor => {
+            anchor.classList.toggle('is-current', anchor.getAttribute('href') === `#${entry.target.id}`);
+          });
+        }
+      });
+    }, { rootMargin: '-35% 0px -55% 0px' });
+    sections.forEach(section => observer.observe(section));
+  </script>
 </body>
 </html>
